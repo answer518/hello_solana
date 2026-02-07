@@ -1,0 +1,15 @@
+[package]
+name = "blueshift_pinocchio_escrow"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+name = "blueshift_pinocchio_escrow"
+
+[dependencies]
+pinocchio = "0.9.2"
+pinocchio-associated-token-account = "0.2.0"
+pinocchio-system = "0.4.0"
+pinocchio-token = "0.4.0"
+solana-program = "1.18.15"

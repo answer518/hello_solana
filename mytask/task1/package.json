@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"description": "",
 	"scripts": {
-		"mint": "ts-node mint.ts",
+		"mint": "ts-node mint-spl-token.ts",
 		"secret": "ts-node scret.ts"
 	},
 	"dependencies": {
